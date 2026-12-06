@@ -25,7 +25,7 @@ import org.jetbrains.annotations.Nullable;
  * <b>客户端专用</b>：引用 {@code PoseStack}（blaze3d）、{@code ModelPart}
  * 以及 playerAnimator 的客户端渲染 API，这些在服务端都不存在。
  *
- * <p>调用方全部在客户端路径（{@code mixin/client/*} 与 {@code compat/ysm/*}）。
+ * <p>调用方全部在客户端路径（{@code mixin/client/*}）。
  */
 @OnlyIn(Dist.CLIENT)
 public final class NpcAnimator {

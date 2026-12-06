@@ -10,7 +10,7 @@ import net.minecraftforge.api.distmarker.OnlyIn;
  * （{@code ModelPart} / {@code PartPose}），这些类**在服务端不存在**。
  *
  * <p>实际调用方只有 {@code mixin/client/*}（靠 mixins.json 的 {@code "client"} 段
- * 隔离）与 {@code compat/ysm/*}（全部标了 {@code @OnlyIn(Dist.CLIENT)}），
+ * 隔离），
  * 所以服务端本来就不会加载它。这里补上标注是为了**让边界显式**，
  * 防止以后有人从服务端路径误引用而炸服。
  */

@@ -14,9 +14,8 @@ import org.jetbrains.annotations.Nullable;
  * </pre>
  * 所以 DataAI 上的任何新字段都**到不了客户端**。
  *
- * <p>而这两个方法里都有 {@code display.save/readToNBT}，
- * 本 mod 的 YSM 模型名一直工作正常，正是因为它存在 DataDisplay 上。
- * 这个镜像搭的就是同一条便车。
+ * <p>这两个方法都调用 {@code display.save/readToNBT}，
+ * 因此在 DataDisplay 上镜像动画组即可沿原 spawn 链路同步。
  *
  * <h2>这修的是什么 bug</h2>
  * 「持握武器动作不连续，重进世界就失效」：

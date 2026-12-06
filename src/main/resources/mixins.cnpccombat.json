@@ -11,7 +11,7 @@
     "EntityAIAttackTargetMixin",
     "EntityAIRangedAttackMixin",
     "DataAIMixin",
-    "DataDisplayYsmMixin",
+    "DataDisplayAnimGroupMixin",
     "DataDisplayAnimationMixin"
   ],
   "client": [
@@ -21,9 +21,7 @@
     "client.LivingEntityRendererMixin",
     "client.RenderCustomNpcMixin",
     "client.GuiNpcAIMixin",
-    "client.GuiCreationEntitiesYsmMixin",
-    "client.GuiCreationScreenMixin",
-    "client.RenderNPCInterfaceYsmMixin"
+    "client.GuiCreationEntitiesAnimationMixin"
   ],
   "injectors": {
     "defaultRequire": 1

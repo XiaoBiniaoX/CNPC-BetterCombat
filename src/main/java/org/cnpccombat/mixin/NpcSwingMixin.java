@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/** BC 近战只发实际起手的动画包；客户端用该包驱动 NPC 骨骼和 YSM 挥击。 */
+/** BC 近战只发实际起手的动画包；客户端用该包驱动 NPC 骨骼。 */
 @Mixin(LivingEntity.class)
 public abstract class NpcSwingMixin {
     @Inject(method = "swing(Lnet/minecraft/world/InteractionHand;Z)V", at = @At("HEAD"), cancellable = true)
